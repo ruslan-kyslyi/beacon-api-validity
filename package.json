@@ -1,0 +1,19 @@
+{
+  "name": "node-test",
+  "version": "1.0.0",
+  "scripts": {
+    "attestation": "tsx src/beacon-attestation-validity.ts",
+    "sync-committee": "tsx src/beacon-sync-committee-validity.ts",
+    "history": "tsx src/beacon-attestation-history.ts",
+    "all": "npm run attestation && npm run sync-committee && npm run history"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "p-throttle": "^6.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  }
+}
